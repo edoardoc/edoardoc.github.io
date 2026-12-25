@@ -20,18 +20,22 @@
     <meta property="og:image:alt" content="500nits. Software in the AI era." />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="preload" href="/assets/fonts/karla-latin.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="/hub.css" />
-    <!-- Christmas decoration: remove this style, the .christmas-tree div, /assets/christmas-tree.svg, and /assets/christmas-hat.svg after the holidays. -->
+    <meta name="darkreader-lock" />
+    <link rel="stylesheet" href="/hub.css?v=2" />
+    <link rel="stylesheet" href="/farm.css" />
+    <!-- Christmas decoration: remove this style, the .christmas-trees div, /assets/christmas-tree.svg, and /assets/christmas-hat.svg after the holidays. -->
     <style>
-      /* The box is 4/7 of the tree's width, so the right edge of the page crops the rest. */
-      .christmas-tree { --tree: 47vw; position: absolute; z-index: -1; top: 0; right: 0; width: calc(var(--tree) * 4 / 7); height: calc(var(--tree) * 820 / 700); background: url("/assets/christmas-tree.svg?v=2") no-repeat left top / var(--tree) auto; pointer-events: none; }
-      @media (max-width: 650px) { .christmas-tree { --tree: 84vw; } }
+      /* Three trees standing on the bottom edge of the band; the negative margins keep the band's height unchanged. */
+      .christmas-trees { flex: none; align-self: flex-end; width: 150px; height: 70px; margin: -25px auto -18px -10px; background: url("/assets/christmas-tree.svg?v=2") no-repeat 0 100% / 56px auto, url("/assets/christmas-tree.svg?v=2") no-repeat 60px 100% / 36px auto, url("/assets/christmas-tree.svg?v=2") no-repeat 100px 100% / 46px auto; pointer-events: none; }
+      @media (max-width: 850px) { .christmas-trees { width: 56px; } }
+      @media (max-width: 650px) { .christmas-trees { width: 96px; height: 48px; margin: -4px auto 0 4px; background-size: 40px auto, 25px auto, 32px auto; background-position: 0 100%, 40px 100%, 64px 100%; } }
       .wordmark span { position: relative; }
       .wordmark span::before { content: ""; position: absolute; left: -0.3em; top: -0.3em; width: 1.05em; height: 0.853em; background: url("/assets/christmas-hat.svg") no-repeat center / contain; transform: rotate(-10deg); pointer-events: none; }
-      @media print { .christmas-tree, .wordmark span::before { display: none; } }
+      @media print { .christmas-trees, .wordmark span::before { display: none; } }
     </style>
     <script src="/newsletter-config.js" defer></script>
     <script src="/newsletter.js" defer></script>
+    <script type="module" src="/farm.js"></script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -49,20 +53,34 @@
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
-    <div class="christmas-tree" aria-hidden="true"></div>
-    <div class="page">
-      <header class="masthead">
-        <a class="wordmark" href="/" aria-label="500nits home">
-          <img src="/favicon.svg" alt="" width="42" height="42" />
-          <span>500nits</span>
-        </a>
-        <nav aria-label="Main navigation">
-          <a href="#products">Products</a>
-          <a href="/about/">About</a>
-          <a class="updates-link" href="#updates">Get updates <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" /></svg></a>
-        </nav>
-      </header>
+    <div class="farm" aria-hidden="true">
+      <img src="/assets/farm/1-sky.svg" alt="" width="1600" height="800" data-speed="0.08" />
+      <img src="/assets/farm/2-moon.svg" alt="" width="1600" height="800" data-speed="0.18" />
+      <img src="/assets/farm/3-constellations.svg" alt="" width="1600" height="800" data-speed="0.3" />
+      <img src="/assets/farm/4-city.svg" alt="" width="1600" height="800" data-speed="0.42" />
+      <img src="/assets/farm/5-fields.svg" alt="" width="1600" height="800" data-speed="0.6" />
+      <img src="/assets/farm/6-farm.svg" alt="" width="1600" height="800" data-speed="0.8" />
+      <img src="/assets/farm/7-foreground.svg" alt="" width="1600" height="800" data-speed="1" />
+    </div>
 
+    <div class="farm-band">
+      <div class="page">
+        <header class="masthead">
+          <a class="wordmark" href="/" aria-label="500nits home">
+            <img src="/favicon.svg" alt="" width="42" height="42" />
+            <span>500nits</span>
+          </a>
+          <div class="christmas-trees" aria-hidden="true"></div>
+          <nav aria-label="Main navigation">
+            <a href="#products">Products</a>
+            <a href="/about/">About</a>
+            <a class="updates-link" href="#updates">Get updates <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" /></svg></a>
+          </nav>
+        </header>
+      </div>
+    </div>
+
+    <div class="page">
       <main id="main">
         <section class="intro" aria-labelledby="intro-title">
           <h1 id="intro-title">Software in<br /> the AI era.</h1>

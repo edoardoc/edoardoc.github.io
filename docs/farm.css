@@ -1,0 +1,24 @@
+/* Night farm parallax on the homepage. Speeds are the data-speed values in index.html. */
+.farm {
+  --farm-width: max(100vw, 1000px);            /* phones see the middle of a 1000px-wide scene */
+  --farm-height: calc(var(--farm-width) / 2);  /* the full drawing is 2:1; a smaller height crops the bottom */
+  position: relative;
+  height: var(--farm-height);
+  overflow: hidden;
+  background: #3a80d4;
+}
+.farm img { position: absolute; top: 0; left: 50%; width: var(--farm-width); height: auto; margin-left: calc(var(--farm-width) / -2); will-change: transform; }
+
+/* Logo and menu band: same blue as the ground in 7-foreground.svg, so the two join up. */
+/* It sticks to the top of the window once the scene has scrolled past. */
+:root { scroll-padding-top: 82px; }        /* keeps menu links from landing under the band */
+.farm-band { position: sticky; top: 0; z-index: 1; margin-top: -1px; background: #0a2250; color: #fff; }
+.farm-band .masthead { border-bottom: 0; padding-block: 18px; }
+@media (max-width: 650px) { :root { scroll-padding-top: 100px; } .farm-band .masthead { gap: 4px; padding-block: 14px 8px; } }
+.farm-band .wordmark img { filter: brightness(0) invert(1); }
+
+@media print {
+  .farm { display: none; }
+  .farm-band { position: static; background: none; color: inherit; }
+  .farm-band .wordmark img { filter: none; }
+}

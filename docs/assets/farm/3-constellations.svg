@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800" width="1600" height="800">
+<g id="c-star" transform="translate(205 130) rotate(-11) scale(1.15) translate(-205 -130)">
+<path d="M232 80H168L150 98V166L168 184H232V158H184L176 150V114L184 106H232zM262 66l6 14 15 1-12 10 4 15-13-8-13 8 4-15-12-10 15-1z" fill="none" stroke="#a9d4ff" stroke-width="2.4" stroke-opacity="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="232" cy="80" r="3.6" fill="#fff"/>
+<circle cx="150" cy="98" r="3.6" fill="#fff"/>
+<circle cx="150" cy="166" r="3.6" fill="#fff"/>
+<circle cx="232" cy="184" r="3.6" fill="#fff"/>
+<circle cx="232" cy="158" r="3.6" fill="#fff"/>
+<circle cx="232" cy="106" r="3.6" fill="#fff"/>
+<circle cx="262" cy="66" r="3.6" fill="#fff"/>
+</g>
+<g id="elephant" transform="translate(500 148) rotate(9) scale(0.9) translate(-500 -148)">
+<path d="M470 78C484 67 516 67 530 78M470 78C448 60 412 64 405 92C400 118 412 152 430 169C440 176 448 168 450 156C452 146 456 140 462 134M530 78C552 60 588 64 595 92C600 118 588 152 570 169C560 176 552 168 550 156C548 146 544 140 538 134M470 78C455 94 453 116 462 134C471 148 479 158 480 178C481 206 490 228 513 229C533 229 541 214 537 201L524 204C526 213 517 217 512 209C508 200 519 192 520 176C521 158 529 148 538 134C547 116 545 94 530 78M467 143C457 158 457 174 464 186C468 175 473 167 478 162M533 143C543 158 543 174 536 186C532 175 527 167 522 162M472 111Q479 104 487 111M513 111Q521 104 528 111M488 176Q499 181 511 176M489 190Q498 195 508 190" fill="none" stroke="#a9d4ff" stroke-width="2.4" stroke-opacity="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="470" cy="78" r="3.6" fill="#fff"/>
+<circle cx="530" cy="78" r="3.6" fill="#fff"/>
+<circle cx="405" cy="92" r="3.6" fill="#fff"/>
+<circle cx="595" cy="92" r="3.6" fill="#fff"/>
+<circle cx="430" cy="169" r="3.6" fill="#fff"/>
+<circle cx="570" cy="169" r="3.6" fill="#fff"/>
+<circle cx="464" cy="186" r="3.6" fill="#fff"/>
+<circle cx="536" cy="186" r="3.6" fill="#fff"/>
+<circle cx="480" cy="114" r="3.6" fill="#fff"/>
+<circle cx="520" cy="114" r="3.6" fill="#fff"/>
+<circle cx="537" cy="201" r="3.6" fill="#fff"/>
+</g>
+<g id="coffee" transform="translate(1075 130) rotate(-13) scale(1.1) translate(-1075 -130)">
+<path d="M1030 128h84c0 34-14 56-42 56s-42-22-42-56zM1113 136c26-4 26 32-6 32M1018 198c30 12 78 12 108 0M1058 112c-14-18 14-24 2-46M1084 112c-14-18 14-24 2-46" fill="none" stroke="#a9d4ff" stroke-width="2.4" stroke-opacity="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1030" cy="128" r="3.6" fill="#fff"/>
+<circle cx="1114" cy="128" r="3.6" fill="#fff"/>
+<circle cx="1060" cy="66" r="3.6" fill="#fff"/>
+<circle cx="1086" cy="66" r="3.6" fill="#fff"/>
+<circle cx="1018" cy="198" r="3.6" fill="#fff"/>
+<circle cx="1126" cy="198" r="3.6" fill="#fff"/>
+</g>
+<g id="go" transform="translate(1213 235) rotate(-7) scale(0.85) translate(-1213 -235)">
+<path d="M1222 218A25 25 0 1 0 1226 238H1206M1286 235A25 25 0 1 1 1236 235A25 25 0 1 1 1286 235M1140 224h26M1150 236h14M1144 248h24" fill="none" stroke="#a9d4ff" stroke-width="2.4" stroke-opacity="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1222" cy="218" r="3.6" fill="#fff"/>
+<circle cx="1206" cy="238" r="3.6" fill="#fff"/>
+<circle cx="1261" cy="210" r="3.6" fill="#fff"/>
+<circle cx="1261" cy="260" r="3.6" fill="#fff"/>
+<circle cx="1140" cy="224" r="3.6" fill="#fff"/>
+</g>
+<g id="gear" transform="translate(1370 130) rotate(16) scale(1.2) translate(-1370 -130)">
+<path d="M1415.3 122.2L1426.7 123.7L1426.7 136.3L1415.3 137.8L1413.2 145.9L1422.2 152.9L1415.9 163.7L1405.4 159.4L1399.4 165.4L1403.7 175.9L1392.9 182.2L1385.9 173.2L1377.8 175.3L1376.3 186.7L1363.7 186.7L1362.2 175.3L1354.1 173.2L1347.1 182.2L1336.3 175.9L1340.6 165.4L1334.6 159.4L1324.1 163.7L1317.8 152.9L1326.8 145.9L1324.7 137.8L1313.3 136.3L1313.3 123.7L1324.7 122.2L1326.8 114.1L1317.8 107.1L1324.1 96.3L1334.6 100.6L1340.6 94.6L1336.3 84.1L1347.1 77.8L1354.1 86.8L1362.2 84.7L1363.7 73.3L1376.3 73.3L1377.8 84.7L1385.9 86.8L1392.9 77.8L1403.7 84.1L1399.4 94.6L1405.4 100.6L1415.9 96.3L1422.2 107.1L1413.2 114.1zM1351 154v-48h22c18 0 18 25 0 25h-22M1373 131l18 23" fill="none" stroke="#a9d4ff" stroke-width="2.4" stroke-opacity="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1370" cy="73" r="3.6" fill="#fff"/>
+<circle cx="1427" cy="130" r="3.6" fill="#fff"/>
+<circle cx="1313" cy="130" r="3.6" fill="#fff"/>
+<circle cx="1370" cy="187" r="3.6" fill="#fff"/>
+</g>
+</svg>

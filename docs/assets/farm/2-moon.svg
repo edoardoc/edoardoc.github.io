@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800" width="1600" height="800">
+<defs><radialGradient id="g"><stop offset=".38" stop-color="#cfe5ff" stop-opacity=".75"/><stop offset="1" stop-color="#8fc0f6" stop-opacity="0"/></radialGradient></defs>
+<circle cx="800" cy="135" r="270" fill="url(#g)"/>
+<g id="moon" >
+<circle cx="800" cy="135" r="108" fill="#f4f9ff"/>
+<g fill="#d3e5fb"><circle cx="762" cy="105" r="20"/><circle cx="842" cy="168" r="26"/><circle cx="828" cy="86" r="11"/><circle cx="775" cy="188" r="13"/></g>
+</g>
+</svg>

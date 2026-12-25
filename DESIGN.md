@@ -97,7 +97,7 @@ components:
 
 The hub feels like a simple printed sheet: white paper, navy lettering, generous margins, and direct first-person copy. The existing mark and Karla carry its identity. This records the hub's implemented system; product sites retain their own visual identities.
 
-Lo-fi means restrained and readable. Ordinary links, horizontal rules, and one inverted newsletter region establish hierarchy without decorative motion or illustration.
+Lo-fi means restrained and readable. Ordinary links, horizontal rules, and one inverted newsletter region establish hierarchy. The homepage night-farm scene is the one place for illustration, gradients, and decorative motion.
 
 **Key Characteristics:**
 - Navy on white, with navy-derived supporting shades.
@@ -116,6 +116,10 @@ Lo-fi means restrained and readable. Ordinary links, horizontal rules, and one i
 **Paper** is the page ground and newsletter foreground. **Muted** supports metadata and secondary links. **Rule** separates ordinary rows. **Inverse muted** supports newsletter explanatory text; **inverse rule** separates its revealed status message.
 
 **The Two-Color Identity Rule.** Keep navy and white as the identity; supporting shades provide readable hierarchy rather than introducing another accent.
+
+### Dark version
+
+Dark mode follows the system setting and uses the farm's night blues, never black: page `#102d63`, text `#eaf2ff`, muted `#abc3e8`, rules `#34568f`, newsletter `#1d4f9f`. The homepage band is `#0a2250` in both modes. Pages carry `darkreader-lock` because they supply their own dark theme.
 
 ## Typography
 
@@ -171,6 +175,10 @@ The reading column uses open text sections, with 18px between paragraphs and ben
 
 The inverted panel pairs a short invitation with a labeled email field and a Subscribe action. It has no inline signup note. Submission announces progress and disables the button. A confirmed Nitrosend response shows success; failed requests preserve the email for retry and show a plain error message. Updates links focus the email field. A hidden honeypot stays outside the layout; visitors without JavaScript receive an email contact link.
 
+### Night-farm scene and band
+
+The homepage opens with a full-width scene of seven stacked SVG layers in `docs/assets/farm/`. Each layer scrolls at its own `data-speed`; reduced-motion visitors see it still. The logo and menu band directly below shares the scene's ground color and sticks to the top of the window. Seasonal decoration may sit in the band and must be easy to remove.
+
 ## Do's and Don'ts
 
 ### Do:
@@ -183,7 +191,7 @@ The inverted panel pairs a short invitation with a labeled email field and a Sub
 
 ### Don't:
 
-- **Don't** add decorative animation, flashes, gradients, or shadows.
+- **Don't** add decorative animation, flashes, gradients, or shadows outside the homepage night-farm scene.
 - **Don't** turn product rows into ornamental cards or add rounded control styling.
 - **Don't** introduce a competing accent palette or display font.
 - **Don't** show a successful subscription after a failed, timed-out, or unacknowledged request.

@@ -167,3 +167,19 @@ button:disabled { opacity: 0.6; cursor: wait; }
   .reading-content section + section { margin-top: 36px; }
   .history li { grid-template-columns: 1fr; gap: 8px; }
 }
+
+/* Dark version: night blues from the farm scene, never black. Follows the system setting. */
+@media screen and (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --ink: #eaf2ff;
+    --paper: #102d63;
+    --muted: #abc3e8;
+    --rule: #34568f;
+  }
+  .wordmark img { filter: brightness(0) invert(1); }
+  /* The panel keeps white on blue, one step lighter than the page. */
+  .newsletter { --ink: #1d4f9f; --paper: #fff; --muted: #526078; }
+  .newsletter input { color: #1f2d4d; caret-color: #1f2d4d; }
+  .newsletter-copy > p, .signup-status { color: #eaf2ff; }
+}
