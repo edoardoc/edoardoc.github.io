@@ -21,12 +21,14 @@
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="preload" href="/assets/fonts/karla-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="/hub.css" />
-    <!-- Christmas decoration: remove this style, the .christmas-tree div, and /assets/christmas-tree.svg after the holidays. -->
+    <!-- Christmas decoration: remove this style, the .christmas-tree div, /assets/christmas-tree.svg, and /assets/christmas-hat.svg after the holidays. -->
     <style>
-      /* The box is 3/7 of the tree's width, so the right edge of the page crops the rest. */
-      .christmas-tree { --tree: 47vw; position: absolute; z-index: -1; top: 0; right: 0; width: calc(var(--tree) * 3 / 7); height: calc(var(--tree) * 820 / 700); background: url("/assets/christmas-tree.svg") no-repeat left top / var(--tree) auto; pointer-events: none; }
+      /* The box is 4/7 of the tree's width, so the right edge of the page crops the rest. */
+      .christmas-tree { --tree: 47vw; position: absolute; z-index: -1; top: 0; right: 0; width: calc(var(--tree) * 4 / 7); height: calc(var(--tree) * 820 / 700); background: url("/assets/christmas-tree.svg?v=2") no-repeat left top / var(--tree) auto; pointer-events: none; }
       @media (max-width: 650px) { .christmas-tree { --tree: 84vw; } }
-      @media print { .christmas-tree { display: none; } }
+      .wordmark span { position: relative; }
+      .wordmark span::before { content: ""; position: absolute; left: -0.3em; top: -0.3em; width: 1.05em; height: 0.853em; background: url("/assets/christmas-hat.svg") no-repeat center / contain; transform: rotate(-10deg); pointer-events: none; }
+      @media print { .christmas-tree, .wordmark span::before { display: none; } }
     </style>
     <script src="/newsletter-config.js" defer></script>
     <script src="/newsletter.js" defer></script>
