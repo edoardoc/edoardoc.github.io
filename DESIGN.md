@@ -177,7 +177,7 @@ The inverted panel pairs a short invitation with a labeled email field and a Sub
 
 ### Night-farm scene and band
 
-The homepage opens with a full-width scene of seven stacked SVG layers in `docs/assets/farm/`. Each layer scrolls at its own `data-speed`; reduced-motion visitors see it still. The logo and menu band directly below shares the scene's ground color and sticks to the top of the window. Seasonal decoration may sit in the band and must be easy to remove.
+The homepage opens with a full-width scene of seven stacked SVG layers in `docs/assets/farm/`. Each layer scrolls at its own `--speed`; reduced-motion visitors see it still. The logo and menu band directly below shares the scene's ground color and sticks to the top of the window. Seasonal decoration may sit in the band and must be easy to remove.
 
 ## Do's and Don'ts
 
