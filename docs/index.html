@@ -25,12 +25,10 @@
     <link rel="stylesheet" href="/farm.css?v=2" />
     <!-- Christmas decoration: remove this style, the .christmas-tree div, /assets/christmas-tree.svg, and /assets/christmas-hat.svg after the holidays. -->
     <style>
-      /* One tree standing on the bottom edge of the band, in its centre. */
-      .farm-band .masthead { position: relative; }
-      .christmas-tree { position: absolute; left: 50%; bottom: 0; width: 60px; height: 71px; margin-left: -30px; background: url("/assets/christmas-tree.svg?v=2") no-repeat center bottom / contain; pointer-events: none; }
-      /* Too narrow for the true centre: sit between the logo and the menu. */
-      @media (min-width: 651px) and (max-width: 850px) { .christmas-tree { position: static; flex: none; align-self: flex-end; margin: -26px auto -18px; } }
-      @media (max-width: 650px) { .christmas-tree { left: max(50%, 168px); top: 8px; bottom: auto; width: 42px; height: 49px; margin-left: -21px; } }
+      /* A close-up of one branch, reaching in from the right edge of the window. It stays inside the margin, clear of the menu,
+         and is narrow enough that the branch leaves through the side, never cut flat along the top. */
+      .christmas-tree { position: absolute; top: 0; right: 0; width: clamp(44px, calc((100% - 1080px) / 2 - 14px), 108px); height: 100%; background: url("/assets/christmas-tree.svg?v=2") no-repeat -42px -591px / 700px auto; pointer-events: none; }
+      @media (max-width: 650px) { .christmas-tree { width: 78px; height: 58px; background-size: 504px auto; background-position: -30px -426px; } }
       .wordmark span { position: relative; }
       .wordmark span::before { content: ""; position: absolute; left: -0.3em; top: -0.3em; width: 1.05em; height: 0.853em; background: url("/assets/christmas-hat.svg") no-repeat center / contain; transform: rotate(-10deg); pointer-events: none; }
       @media print { .christmas-tree, .wordmark span::before { display: none; } }
@@ -66,13 +64,13 @@
     </div>
 
     <div class="farm-band">
+      <div class="christmas-tree" aria-hidden="true"></div>
       <div class="page">
         <header class="masthead">
           <a class="wordmark" href="/" aria-label="500nits home">
             <img src="/favicon.svg" alt="" width="42" height="42" />
             <span>500nits</span>
           </a>
-          <div class="christmas-tree" aria-hidden="true"></div>
           <nav aria-label="Main navigation">
             <a href="#products">Products</a>
             <a href="/about/">About</a>
